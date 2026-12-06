@@ -1370,3 +1370,14 @@ footer {
 #contact h2 .arrow-icon::after {
     height: 3px;
 }
+/* About page — heading spacing */
+
+.about-profile > .text-link {
+    display: inline-block;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.about-profile h1 {
+    margin-top: 30px;
+}
