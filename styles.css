@@ -1323,3 +1323,36 @@ footer {
     }
 }
 
+/* Clean arrows — no emoji */
+
+.arrow-icon {
+    display: inline-block;
+    position: relative;
+    width: 0.75em;
+    height: 0.75em;
+    margin-left: 6px;
+    flex-shrink: 0;
+}
+
+.arrow-icon::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 65%;
+    height: 65%;
+    border-top: 1.5px solid currentColor;
+    border-right: 1.5px solid currentColor;
+}
+
+.arrow-icon::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 135%;
+    height: 1.5px;
+    background: currentColor;
+    transform: rotate(-45deg);
+    transform-origin: left center;
+}
