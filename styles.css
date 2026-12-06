@@ -1356,3 +1356,17 @@ footer {
     transform: rotate(-45deg);
     transform-origin: left center;
 }
+#contact h2 .arrow-icon {
+    width: 0.65em;
+    height: 0.65em;
+    margin-left: 15px;
+    vertical-align: middle;
+}
+
+#contact h2 .arrow-icon::before {
+    border-width: 3px;
+}
+
+#contact h2 .arrow-icon::after {
+    height: 3px;
+}
