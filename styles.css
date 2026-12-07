@@ -1381,3 +1381,70 @@ footer {
 .about-profile h1 {
     margin-top: 30px;
 }
+/* MUSHU THE MUSHROOM */
+
+.mushu-section {
+    border-top: 1px solid var(--line);
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.mushu-intro {
+    margin: 40px 0;
+}
+
+.mushu-intro h2 {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: clamp(40px, 6vw, 90px);
+    font-weight: 400;
+    letter-spacing: -0.05em;
+    line-height: 1.1;
+    color: var(--accent);
+    margin: 0 0 20px;
+}
+
+.mushu-subtitle {
+    font-size: 20px;
+    color: var(--muted);
+}
+
+.mushu-description {
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+.mushu-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.mushu-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.mushu-gallery img:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .mushu-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .mushu-intro h2 {
+        font-size: 42px;
+    }
+
+    .mushu-section {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+}
