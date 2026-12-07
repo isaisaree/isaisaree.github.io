@@ -1448,3 +1448,66 @@ footer {
         padding-bottom: 40px;
     }
 }
+/* MUSHU THE MUSHROOM */
+
+.mushu-section {
+    border-top: 1px solid var(--line);
+    padding: 60px 0;
+}
+
+.mushu-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 50px 0 70px;
+}
+
+.mushu-logo {
+    display: block;
+    width: 280px;
+    max-width: 80%;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 25px;
+}
+
+.mushu-tagline {
+    font-size: 22px;
+    color: var(--accent);
+    margin: 10px 0;
+}
+
+.mushu-brand .mushu-description {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--muted);
+    max-width: 500px;
+    margin: 10px auto;
+}
+
+@media (max-width: 768px) {
+
+    .mushu-logo {
+        width: 200px;
+    }
+
+    .mushu-brand {
+        padding: 30px 0 45px;
+    }
+
+    .mushu-tagline {
+        font-size: 18px;
+    }
+
+    .mushu-brand .mushu-description {
+        font-size: 14px;
+    }
+}
+.case-study-gallery video {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
