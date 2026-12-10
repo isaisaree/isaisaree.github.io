@@ -1511,3 +1511,33 @@ footer {
     margin: 0;
     padding: 0;
 }
+
+/* VIEW PROJECT BUTTON */
+
+.view-project {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    margin-top: 22px;
+    padding: 12px 20px;
+
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    background: transparent;
+
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+
+    cursor: pointer;
+    transition: background 0.25s ease,
+                color 0.25s ease;
+}
+
+.project:hover .view-project,
+.project:focus-visible .view-project {
+    background: var(--accent);
+    color: #ffffff;
+}
